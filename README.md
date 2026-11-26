@@ -26,7 +26,7 @@ A responsive admin dashboard built using HTML and CSS.
 3. Open index.html using Live Server.
 
 ## Author
-Web Development Student
+Madhumitha
 
 ## Dashboard Update
 Added responsive dashboard layout and statistics.
